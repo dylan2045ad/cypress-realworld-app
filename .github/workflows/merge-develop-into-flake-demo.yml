@@ -5,6 +5,8 @@ on:
       - develop
 jobs:
   merge-develop-into-flake-demo:
+    # The demo branch belongs to the upstream repository.
+    if: github.repository == 'cypress-io/cypress-realworld-app'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
